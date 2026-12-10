@@ -1,15 +1,15 @@
 
 server:
-  port: 8082
+  port: ${PORT:8082}
 
 spring:
   application:
     name: user-service
 
   datasource:
-    url: jdbc:mysql://localhost:3306/shopease_users?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
-    username: ${DB_USERNAME:root}
-    password: ${DB_PASSWORD:shilpa6299@123}
+    url: jdbc:mysql://${DB_HOST}:${DB_PORT}/${DB_NAME}?useSSL=true&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -23,7 +23,7 @@ spring:
 eureka:
   client:
     service-url:
-      defaultZone: http://localhost:8761/eureka/
+      defaultZone: https://backend-service-registry.onrender.com/eureka/
 
 shopease:
-  admin-registration-code: ${SHOPEASE_ADMIN_REGISTRATION_CODE:ShopEaseAdmin2026!}
+  admin-registration-code: ${SHOPEASE_ADMIN_REGISTRATION_CODE}
