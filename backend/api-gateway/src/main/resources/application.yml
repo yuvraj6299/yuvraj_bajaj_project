@@ -1,3 +1,4 @@
+
 server:
   port: ${PORT:8081}
 
@@ -14,8 +15,9 @@ spring:
       globalcors:
         cors-configurations:
           '[/**]':
-            allowedOrigins: 
+            allowedOrigins:
               - "http://localhost:4200"
+              - "https://astounding-tartufo-8384e0.netlify.app"
             allowedMethods:
               - GET
               - POST
