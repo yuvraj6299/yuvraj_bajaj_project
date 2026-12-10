@@ -2,7 +2,7 @@ import { Injectable, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { tap } from 'rxjs';
 
-const API = 'http://localhost:8081/api';
+const API = 'https://shopease-api-gateway.onrender.com/api';
 
 @Injectable({
   providedIn: 'root'

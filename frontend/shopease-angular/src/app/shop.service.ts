@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
-const API = 'http://localhost:8081/api';
+const API = 'https://shopease-api-gateway.onrender.com/api';
 
 @Injectable({
   providedIn: 'root'

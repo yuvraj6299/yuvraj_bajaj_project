@@ -442,8 +442,7 @@ interface Product {
 
 export class AdminComponent implements OnInit {
 
-  private apiUrl = 'http://localhost:8081/api/products';
-
+  private apiUrl = 'https://shopease-api-gateway.onrender.com/api/products';
   products: Product[] = [];
 
   product: Product = this.emptyProduct();
