@@ -1,0 +1,1 @@
+package com.shopease.user; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertTrue; class UserContextTest { @Test void testPlaceholder(){assertTrue(true);} }

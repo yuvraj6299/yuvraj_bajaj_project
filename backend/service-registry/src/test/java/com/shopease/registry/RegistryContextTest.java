@@ -1,0 +1,1 @@
+package com.shopease.registry; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertTrue; class RegistryContextTest { @Test void testPlaceholder(){assertTrue(true);} }

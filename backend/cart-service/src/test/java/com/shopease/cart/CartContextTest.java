@@ -1,0 +1,1 @@
+package com.shopease.cart; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertTrue; class CartContextTest { @Test void testPlaceholder(){assertTrue(true);} }

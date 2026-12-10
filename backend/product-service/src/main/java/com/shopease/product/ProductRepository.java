@@ -1,0 +1,1 @@
+package com.shopease.product; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface ProductRepository extends JpaRepository<Product,Long>{List<Product> findByActiveTrue(); List<Product> findByNameContainingIgnoreCaseAndActiveTrue(String name); List<Product> findByCategoryIgnoreCaseAndActiveTrue(String category);}

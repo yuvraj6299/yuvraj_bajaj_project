@@ -1,0 +1,1 @@
+package com.shopease.order; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface OrderRepository extends JpaRepository<ShopOrder,Long>{List<ShopOrder> findByUserIdOrderByCreatedAtDesc(Long userId);}

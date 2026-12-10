@@ -1,0 +1,1 @@
+package com.shopease.order; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertTrue; class OrderContextTest { @Test void testPlaceholder(){assertTrue(true);} }

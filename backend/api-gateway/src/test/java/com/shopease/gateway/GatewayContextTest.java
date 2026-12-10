@@ -1,0 +1,1 @@
+package com.shopease.gateway; import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertTrue; class GatewayContextTest { @Test void testPlaceholder(){assertTrue(true);} }
