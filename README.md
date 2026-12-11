@@ -2,9 +2,9 @@
 
 Welcome to **ShopEase!** 🚀
 
-ShopEase is a full-stack e-commerce application developed using **Angular, Java Spring Boot, Microservices Architecture and MySQL**. It provides a platform where users can browse products, manage shopping carts, place orders and manage payments.
+ShopEase is a full-stack e-commerce application developed using **Angular, Java Spring Boot, Microservices Architecture, and MySQL**. It provides a platform where users can browse products, manage shopping carts, place orders, and manage payments.
 
-The application follows a microservices architecture, where each business functionality is developed and maintained as an independent service.
+The application follows a **Microservices Architecture**, where each business functionality is developed and maintained as an independent service.
 
 ---
 
@@ -13,7 +13,7 @@ The application follows a microservices architecture, where each business functi
 ### 👤 User Management
 - User registration and login.
 - Manage user information.
-- User service for handling customer-related operations.
+- User Service for handling customer-related operations.
 
 ### 🛍️ Product Management
 - Display available products.
@@ -31,7 +31,7 @@ The application follows a microservices architecture, where each business functi
 - Track order details.
 
 ### 💳 Payment Management
-- Handle payment-related operations.
+- Handle payment operations.
 - Maintain payment information.
 
 ### ⚙️ Microservices Architecture
@@ -71,7 +71,7 @@ The application follows a microservices architecture, where each business functi
 - Order Service
 - Payment Service
 
-### Tools
+### Development Tools
 - Visual Studio Code
 - Spring Tool Suite / IntelliJ IDEA
 - Postman
@@ -111,15 +111,65 @@ ShopEase/
 │   ├── order-service/
 │   └── payment-service/
 │
-└── frontend/
-    └── shopease-angular/
+├── database/
+│
+├── docs/
+│
+├── frontend/
+│   └── shopease-angular/
+│
+└── README.md
 ```
+
+---
+
+## 🌐 Live Application URLs
+
+The ShopEase application is deployed using Netlify and Render.
+
+| Component | Deployed URL |
+|---|---|
+| Angular Frontend (Netlify) | [ShopEase Frontend](https://astounding-tartufo-8384e0.netlify.app) |
+| Eureka Service Registry | [Eureka Dashboard](https://backend-service-registry.onrender.com) |
+| API Gateway | [API Gateway](https://shopease-api-gateway.onrender.com) |
+| User Service | [User Service](https://shopease-user-service.onrender.com) |
+| Product Service | [Product Service](https://shopease-product-service-6yoj.onrender.com) |
+| Cart Service | Add deployed Cart Service URL |
+| Order Service | Add deployed Order Service URL |
+| Payment Service | Add deployed Payment Service URL |
+
+### 🔗 Application Access
+
+- **Frontend:** Open the Netlify URL to access ShopEase.
+- **Eureka Dashboard:** Open the Service Registry URL to access the service registry.
+- **Backend APIs:** The Angular frontend communicates with backend microservices through the API Gateway.
+
+**Note:** Individual microservice URLs are listed for reference. Frontend API requests are routed through the API Gateway.
+
+---
+
+## 💻 Local Application URLs
+
+The following URLs are used when running the application on your local machine.
+
+| Component | Local URL |
+|---|---|
+| Angular Frontend | http://localhost:4200 |
+| Eureka Service Registry | http://localhost:8761 |
+| API Gateway | http://localhost:8081 |
+| User Service | http://localhost:8082 |
+| Product Service | http://localhost:8083 |
+| Cart Service | http://localhost:8084 |
+| Order Service | http://localhost:8085 |
+| Payment Service | http://localhost:8086 |
 
 ---
 
 ## 💾 Installation and Setup
 
 ### Step 1: Clone the Repository
+
+Clone the GitHub repository:
 
 ```bash
 git clone https://github.com/yuvraj6299/yuvraj_bajaj_project.git
@@ -133,7 +183,7 @@ cd yuvraj_bajaj_project
 
 ### Step 2: Set Up the Database
 
-1. Install and start MySQL.
+1. Install and start MySQL, or configure access to your MySQL database.
 2. Create the following databases:
 
 ```sql
@@ -146,26 +196,29 @@ CREATE DATABASE shopease_payments;
 
 3. Configure database connection details in the respective Spring Boot application YAML configuration files.
 
+**Note:** Keep database credentials secure and do not upload passwords to GitHub.
+
 ### Step 3: Set Up the Backend
 
-Open each backend service in your Java IDE.
+Open the backend project in your Java IDE.
 
-Navigate to the service directory and build the application:
+Navigate to each backend service directory and build the application:
 
 ```bash
 mvn clean install
 ```
 
-Start the services in the appropriate order:
+Start the backend services in the following order:
 
-1. Config Server
-2. Service Registry
+1. Service Registry
+2. API Gateway
 3. User Service
 4. Product Service
 5. Cart Service
 6. Order Service
 7. Payment Service
-8. API Gateway
+
+Keep each service running in its own terminal.
 
 ### Step 4: Set Up the Frontend
 
@@ -175,7 +228,7 @@ Navigate to the Angular project:
 cd frontend/shopease-angular
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 npm install
@@ -195,11 +248,13 @@ Open your browser and navigate to:
 http://localhost:4200
 ```
 
-The Angular frontend communicates with the backend through the API Gateway.
+The Angular frontend communicates with the backend services through the API Gateway.
 
 ---
 
 ## 🔄 Application Workflow
+
+The ShopEase application follows this workflow:
 
 1. The user accesses the Angular frontend.
 2. The frontend sends API requests to the API Gateway.
@@ -214,7 +269,7 @@ The Angular frontend communicates with the backend through the API Gateway.
 
 **ShopEase – Full Stack E-Commerce Application**
 
-https://github.com/yuvraj6299/yuvraj_bajaj_project
+[View Project on GitHub](https://github.com/yuvraj6299/yuvraj_bajaj_project)
 
 ---
 
@@ -226,4 +281,4 @@ Developed as a Full Stack E-Commerce Microservices Project.
 
 ## 🎉 Happy Coding!
 
-Thank you for exploring ShopEase!
+Thank you for exploring **ShopEase!** 🚀
