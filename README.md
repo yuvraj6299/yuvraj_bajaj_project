@@ -134,9 +134,6 @@ The ShopEase application is deployed using Netlify and Render.
 | API Gateway | [API Gateway](https://shopease-api-gateway.onrender.com) |
 | User Service | [User Service](https://shopease-user-service.onrender.com) |
 | Product Service | [Product Service](https://shopease-product-service-6yoj.onrender.com) |
-| Cart Service | Add deployed Cart Service URL |
-| Order Service | Add deployed Order Service URL |
-| Payment Service | Add deployed Payment Service URL |
 
 ### 🔗 Application Access
 
@@ -144,7 +141,7 @@ The ShopEase application is deployed using Netlify and Render.
 - **Eureka Dashboard:** Open the Service Registry URL to access the service registry.
 - **Backend APIs:** The Angular frontend communicates with backend microservices through the API Gateway.
 
-**Note:** Individual microservice URLs are listed for reference. Frontend API requests are routed through the API Gateway.
+**Note:** Frontend API requests are routed through the API Gateway.
 
 ---
 
@@ -154,14 +151,14 @@ The following URLs are used when running the application on your local machine.
 
 | Component | Local URL |
 |---|---|
-| Angular Frontend | http://localhost:4200 |
-| Eureka Service Registry | http://localhost:8761 |
-| API Gateway | http://localhost:8081 |
-| User Service | http://localhost:8082 |
-| Product Service | http://localhost:8083 |
-| Cart Service | http://localhost:8084 |
-| Order Service | http://localhost:8085 |
-| Payment Service | http://localhost:8086 |
+| Angular Frontend | [http://localhost:4200](http://localhost:4200) |
+| Eureka Service Registry | [http://localhost:8761](http://localhost:8761) |
+| API Gateway | [http://localhost:8081](http://localhost:8081) |
+| User Service | [http://localhost:8082](http://localhost:8082) |
+| Product Service | [http://localhost:8083](http://localhost:8083) |
+| Cart Service | [http://localhost:8084](http://localhost:8084) |
+| Order Service | [http://localhost:8085](http://localhost:8085) |
+| Payment Service | [http://localhost:8086](http://localhost:8086) |
 
 ---
 
